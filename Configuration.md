@@ -17,6 +17,7 @@ The Width and Height of the resulting thumbnail. (`otherOptions` is currently no
 
 ## Thumbnailers to use
 `ThumbnailManager.registerThumbnailer(Thumbnailer thumbnailer)`
+
 Add Classes that handle a specific document type to a ThumbnailManager which groups them together.
 
 # Configuration of some specific Thumbnailers
