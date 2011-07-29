@@ -25,16 +25,14 @@ There are two versions of JavaThumbnailer:
   	    <section name="thumbnailing">
   	  	  <!-- Folder where the created thumbnails should be stored.
   	  	       If you change this folder and there already are thumbnails indexed, only new thumbnails will go there. -->
-   	      <param name="thumbnailFolder">thumbs/</param>
-  	    
+   	      <param name="thumbnailFolder">thumbs/</param>    
   	      <!-- Desired Image dimensions of the thumbnail. -->
   	      <param name="imageWidth">160</param>
   	      <param name="imageHeight">120</param>
   	    </section>
   	    <section name="externalHelpers">
 	  	  <!-- Where is OpenOffice installed? If not available, try to auto-detect folders --> 
-  	  	  <!-- <param name="openOfficeHome">file://c:/Programme/OpenOffice.org 3</param> -->
-  	  	  
+  	  	  <!-- <param name="openOfficeHome">file://c:/Programme/OpenOffice.org 3</param> -->  
   	  	  <!-- Where is the profile to use? If not available, a temporary profile is created (at each crawling process start) -->
   	  	  <!-- <param name="openOfficeProfile">plugins/ressources/ooo-template-dir</param> -->
   	    </section>
