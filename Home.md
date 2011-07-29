@@ -6,5 +6,5 @@ First steps ...
 
 ## Versions
 
-* Standalone: Command-line or library usage
-* Plugin: Crawler Plugin of [regain](http://regain.sf.net)
+* **Standalone**: Command-line or library usage
+* **Plugin**: Crawler Plugin of [regain](http://regain.sf.net)
