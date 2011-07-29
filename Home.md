@@ -1,1 +1,5 @@
-Welcome to the java-thumbnailer wiki!
+First steps ...
+
+* [[Building from Source]] (optional)
+* [[Installation]]
+* [[Configuration]]
