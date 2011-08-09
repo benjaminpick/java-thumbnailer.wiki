@@ -67,10 +67,11 @@ There are two versions of JavaThumbnailer:
 		  <namespace name="status">net.sf.regain.ui.desktop.status.sharedlib</namespace>
 		  
 		  <!-- For thumbnailer Plugin -->
-		  <namespace name="thumbnailer">de.uni_siegen.wineme.come_in.thumbnailer.sharedlib</namespace>
+		  <namespace name="thumbnailer">de.uni_siegen.wineme.come_in.thumbnailer.plugin.sharedlib</namespace>
 		</simple_register_namespace>
   
 #### Server Search
 *(If you don't use the tomcat server search, you can skip this section.)*
 
 6. Copy `web/taglib/thumbnailer.jar` into the deployed application folder `WEB-INF/lib`.
+7. Restart Tomcat or the regain-application.
