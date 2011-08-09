@@ -48,14 +48,14 @@ There are two versions of JavaThumbnailer:
 
 ### Search
 
-4. Extract web/ to your web/-Folder (Server: deployed folder). It contains:
+4. Extract `web/` to your web/-Folder (Server: deployed folder). It contains:
   * `search_example.jsp` : Modified version of `regain/web/common/search.jsp` . If you didn't modify it, you can overwrite the regain version of `search.jsp`
   * `img/image_missing.png` : Example of an image that is shown instead of the thumbnail when thumbnail generation failed
   * `taglib/regain-thumbnailer.tld` : Tag declarations. Used only by the server version.
   * `taglib/thumbnailer.jar`: Tag implementations. Used by server & desktop version.
 
 #### Desktop Search
-(If you don't use the desktop search, you can skip this section.)
+//(If you don't use the desktop search, you can skip this section.)//
 
 5. Add the thumbnailer-Tag in `DesktopConfiguration.xml`:
 
@@ -71,6 +71,6 @@ There are two versions of JavaThumbnailer:
 		</simple_register_namespace>
   
 #### Server Search
-(If you don't use the tomcat server search, you can skip this section.)
+//(If you don't use the tomcat server search, you can skip this section.)//
 
 6. Copy thumbnailer.jar into the deployed application folder `WEB-INF/lib`.
