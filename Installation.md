@@ -73,4 +73,4 @@ There are two versions of JavaThumbnailer:
 #### Server Search
 *(If you don't use the tomcat server search, you can skip this section.)*
 
-6. Copy thumbnailer.jar into the deployed application folder `WEB-INF/lib`.
+6. Copy `web/taglib/thumbnailer.jar` into the deployed application folder `WEB-INF/lib`.
