@@ -59,16 +59,16 @@ There are two versions of JavaThumbnailer:
 
 5. Add the thumbnailer-Tag in `DesktopConfiguration.xml`:
 
-	<!-- Register namespaces for Simple Server -->
-	<simple_register_namespace>
-	  <!-- Default namespaces: search, config, status -->
-	  <namespace name="search">net.sf.regain.search.sharedlib</namespace>
-	  <namespace name="config">net.sf.regain.ui.desktop.config.sharedlib</namespace>
-	  <namespace name="status">net.sf.regain.ui.desktop.status.sharedlib</namespace>
-	  
-	  <!-- For thumbnailer Plugin -->
-	  <namespace name="thumbnailer">de.uni_siegen.wineme.come_in.thumbnailer.sharedlib</namespace>
-	</simple_register_namespace>
+		<!-- Register namespaces for Simple Server -->
+		<simple_register_namespace>
+		  <!-- Default namespaces: search, config, status -->
+		  <namespace name="search">net.sf.regain.search.sharedlib</namespace>
+		  <namespace name="config">net.sf.regain.ui.desktop.config.sharedlib</namespace>
+		  <namespace name="status">net.sf.regain.ui.desktop.status.sharedlib</namespace>
+		  
+		  <!-- For thumbnailer Plugin -->
+		  <namespace name="thumbnailer">de.uni_siegen.wineme.come_in.thumbnailer.sharedlib</namespace>
+		</simple_register_namespace>
   
 #### Server Search
 (If you don't use the tomcat server search, you can skip this section.)
