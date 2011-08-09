@@ -55,7 +55,7 @@ There are two versions of JavaThumbnailer:
   * `taglib/thumbnailer.jar`: Tag implementations. Used by server & desktop version.
 
 #### Desktop Search
-//(If you don't use the desktop search, you can skip this section.)//
+*(If you don't use the desktop search, you can skip this section.)*
 
 5. Add the thumbnailer-Tag in `DesktopConfiguration.xml`:
 
@@ -71,6 +71,6 @@ There are two versions of JavaThumbnailer:
 		</simple_register_namespace>
   
 #### Server Search
-//(If you don't use the tomcat server search, you can skip this section.)//
+*(If you don't use the tomcat server search, you can skip this section.)*
 
 6. Copy thumbnailer.jar into the deployed application folder `WEB-INF/lib`.
