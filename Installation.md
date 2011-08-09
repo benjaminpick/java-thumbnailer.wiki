@@ -16,7 +16,7 @@ There are two versions of JavaThumbnailer:
 
 1. Get the recent version of JavaThumbnailer at the [Download Page](https://github.com/benjamin4ruby/java-thumbnailer/archives/master) (or [build it from source](Building from Source).)
 
-# Crawler Plugin
+### Crawler Plugin
 2. Save javathumbnailer-crawlerplugin-${version}.jar it into the `/plugins/`-Folder of regain.
 3. Edit `CrawlerConfiguration.xml` to suit your needs. Here are the default values:
 
@@ -46,7 +46,7 @@ There are two versions of JavaThumbnailer:
 	  	  </config>
 	  	</crawlerPlugin>
 
-# Search
+### Search
 
 4. Extract web/ to your web/-Folder (Server: deployed folder). It contains:
   * `search_example.jsp` : Modified version of `regain/web/common/search.jsp` . If you didn't modify it, you can overwrite the regain version of `search.jsp`
@@ -54,7 +54,7 @@ There are two versions of JavaThumbnailer:
   * `taglib/regain-thumbnailer.tld` : Tag declarations. Used only by the server version.
   * `taglib/thumbnailer.jar`: Tag implementations. Used by server & desktop version.
 
-# Desktop Search
+#### Desktop Search
 (If you don't use the desktop search, you can skip this section.)
 
 5. Add the thumbnailer-Tag in `DesktopConfiguration.xml`:
@@ -70,7 +70,7 @@ There are two versions of JavaThumbnailer:
 	  <namespace name="thumbnailer">de.uni_siegen.wineme.come_in.thumbnailer.sharedlib</namespace>
 	</simple_register_namespace>
   
-# Server Search
+#### Server Search
 (If you don't use the tomcat server search, you can skip this section.)
 
 6. Copy thumbnailer.jar into the deployed application folder `WEB-INF/lib`.
