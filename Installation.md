@@ -14,6 +14,7 @@ There are two versions of JavaThumbnailer:
 
 ## Regain Plugin Version
 
+0. Get the recent version of [regain](http://regain.sourceforge.net/download.php).
 1. Get the recent version of JavaThumbnailer at the [Download Page](https://github.com/benjamin4ruby/java-thumbnailer/archives/master) (or [build it from source](Building from Source).)
 
 ### Crawler Plugin
