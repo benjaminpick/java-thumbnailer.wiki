@@ -30,8 +30,8 @@ There are two versions of JavaThumbnailer:
 	  	  <config>
 	  	    <section name="thumbnailing">
 	  	  	  <!-- Folder where the created thumbnails should be stored.
-	  	  	       If you change this folder and there already are thumbnails indexed, only new thumbnails will go there. -->
-	   	      <param name="thumbnailFolder">thumbs/</param>
+	  	  	       (This is currently hardcoded on the search side, so it must be /thumbs/ on the server. Please forgive.) -->
+	   	      <param name="thumbnailFolder">web/thumbs/</param>
 	  	    
 	  	      <!-- Desired Image dimensions of the thumbnail. -->
 	  	      <param name="imageWidth">160</param>
