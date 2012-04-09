@@ -47,6 +47,8 @@ There are two versions of JavaThumbnailer:
 	  	  </config>
 	  	</crawlerPlugin>
 
+3b. (Optional) Create an [openoffice profile](How to create an OpenOffice Profile).
+
 ### Search
 
 4. Extract `web/` to your web/-Folder (Server: deployed folder). It contains:
