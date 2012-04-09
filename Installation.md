@@ -18,7 +18,7 @@ There are two versions of JavaThumbnailer:
 1. Get the recent version of JavaThumbnailer at the [Download Page](https://github.com/benjamin4ruby/java-thumbnailer/archives/master) (or [build it from source](Building from Source).)
 
 ### Crawler Plugin
-2. Save javathumbnailer-crawlerplugin-${version}.jar it into the `/plugins/`-Folder of regain.
+2. Save javathumbnailer-crawlerplugin-${version}.jar it into the `/plugins/`-Folder of regain. (Delete previous versions of this plugin if you upgrade.)
 3. Edit `CrawlerConfiguration.xml` to suit your needs. Here are the default values:
 
 	    <!-- 
