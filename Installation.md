@@ -5,6 +5,7 @@ There are two versions of JavaThumbnailer:
 
 * If you want to include this as a library to your own project, or use it from command-line only, you should take the **Standalone Version**.
 * For integration into the regain Desktop search, take the **Regain Plugin Version**.
+* External Dependencies: In any case, you should install LibreOffice/OpenOffice as well if you want to convert office files.
 
 ## Standalone Version
 
