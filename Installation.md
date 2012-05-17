@@ -79,3 +79,13 @@ There are two versions of JavaThumbnailer:
 6. Copy `web/taglib/thumbnailer.jar` into the deployed application folder `WEB-INF/lib`.
 7. Make sure you added `<%@taglib uri="taglib/regain-thumbnailer.tld" prefix="thumbnailer" %>` at the top of your jsp where you use the tag `<thumbnailer:img/>`.
 8. Restart Tomcat or the regain-application.
+
+
+Installation FAQ
+================
+
+Q1. When indexing office files, I get the following Exception: `com.sun.star.lang.IllegalArgumentException: URL seems to be an unsupported one`. What does this mean?
+
+A1. This has 2 common causes: 
+  a) The OpenOffice-Process started by regain cannot read the file (Permission denied). Make sure that the file is world-readable or at least readable to regain.
+  b) The corresponding OpenOffice-Program was not installed. (E.g. - You're trying to convert an xls-File, but Calc is not installed.) Under Debian, you should install at least: `sudo apt-get install openoffice.org-headless openoffice.org-writer openoffice.org-calc openoffice.org-impress openoffice.org-draw`
