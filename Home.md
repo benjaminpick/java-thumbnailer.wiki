@@ -4,7 +4,9 @@ First steps ...
 * [[Installation]]
 * [[Configuration]]
 
-[[Used Libraries]]
+Developer Documentation:
+* [[Used Libraries]]
+* [[How To Write A New Thumbnailer]]
 
 ## Versions
 
