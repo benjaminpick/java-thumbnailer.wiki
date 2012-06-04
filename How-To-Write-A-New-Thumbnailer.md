@@ -7,3 +7,4 @@ A Thumbnailer is a class that handles the creation of thumbnail files (PNG) of a
 ## HowTo
 
 * First, create a developing environment by [forking](https://github.com/benjaminpick/java-thumbnailer/fork) this Github project, checking out your copy of it, and following the steps explained in [[Building from source]].
+* Testing: Copy a file of your input file type into test/testfiles. Then run `ant test` and see if something fails.
