@@ -12,3 +12,4 @@ A Thumbnailer is a class that handles the creation of thumbnail files (PNG) of a
   * Regain Version: at [ThumbnailerPlugin.java](https://github.com/benjaminpick/java-thumbnailer/blob/master/plugin/src/de/uni_siegen/wineme/come_in/thumbnailer/plugin/ThumbnailerPlugin.java#L168)
   * Standalone Version: at [Main.java](https://github.com/benjaminpick/java-thumbnailer/blob/master/src/de/uni_siegen/wineme/come_in/thumbnailer/Main.java#L139)
 * **Testing**: Copy a file of your input file type into test/testfiles. Add your thumbnailer to [ThumbnailerFileTestDummy](https://github.com/benjaminpick/java-thumbnailer/blob/master/test/src/de/uni_siegen/wineme/come_in/thumbnailer/test/ThumbnailerFileTestDummy.java#L47). Then run `ant test` and see if something fails, especially ThumbnailGeneratorBasicTest/ThumbnailGeneratorMIMETest.
+* When finished, send me a pull request so that everybody can profit from your improvement!
