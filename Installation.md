@@ -89,5 +89,6 @@ Installation FAQ
 Q1. When indexing office files, I get the following Exception: `com.sun.star.lang.IllegalArgumentException: URL seems to be an unsupported one`. What does this mean?
 
 A1. This has 2 common causes: 
-  a) The OpenOffice-Process started by regain cannot read the file (Permission denied). Make sure that the file is world-readable or at least readable to regain.
-  b) The corresponding OpenOffice-Program was not installed. (E.g. - You're trying to convert an xls-File, but Calc is not installed.) Under Debian, you should install at least: `sudo apt-get install openoffice.org-headless openoffice.org-writer openoffice.org-calc openoffice.org-impress openoffice.org-draw`
+
+  * The OpenOffice-Process started by regain cannot read the file (Permission denied). Make sure that the file is world-readable or at least readable to regain.
+  * Or: The corresponding OpenOffice-Program was not installed. (E.g. - You're trying to convert an xls-File, but Calc is not installed.) Under Debian, you should install at least: `sudo apt-get install openoffice.org-headless openoffice.org-writer openoffice.org-calc openoffice.org-impress openoffice.org-draw`
